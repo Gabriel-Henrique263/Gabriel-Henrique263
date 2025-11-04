@@ -35,12 +35,6 @@
   </header>
 
   <p style="margin:12px 0 0;font-size:0.9rem;line-height:1.4;color:#dff6ff88;">
-    Olá! Sou estudante da Etec de Hortolãndia, do curso de desenvolvimento de sistemas.
+    Olá! Sou estudante da Etec de Hortolãndia, do curso de desenvolvimento de sistemas. Tenho 17 anos e busco mais conhecimentos para ser bem sucedido nessa área
   </p>
 
-  <ul style="margin:12px 0 0;padding:0;display:flex;gap:8px;list-style:none;">
-    <li style="background:rgba(255,255,255,0.04);padding:6px 10px;border-radius:999px;font-size:0.8rem;">#estudante</li>
-    <li style="background:rgba(255,255,255,0.04);padding:6px 10px;border-radius:999px;font-size:0.8rem;">#aprendizado</li>
-    <li style="background:rgba(255,255,255,0.04);padding:6px 10px;border-radius:999px;font-size:0.8rem;">#projetos</li>
-  </ul>
-</div>
